@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENIGMA - The Entrepreneurship Cell of NMIT</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <h1>ENIGMA</h1>
+                <div class="loading-subtitle">THE ENTREPRENEURSHIP CELL OF NMIT</div>
+            </div>
+            <div class="loading-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="./circle-cropped.png" class="navbar-logo">
+                <span class="logo-text">enigma</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-target="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-target="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#events" class="nav-link" data-target="events">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link" data-target="testimonials">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-target="contact">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="particles-container" id="particles"></div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title typewriter" id="hero-title">ENIGMA</h1>
+                <p class="hero-subtitle fade-in-up">THE ENTREPRENEURSHIP CELL OF NMIT</p>
+                <div class="hero-description fade-in-up">
+                    <p>Transforming innovative minds into successful entrepreneurs through mentorship, resources, and community support.</p>
+                </div>
+                <button class="btn btn--primary hero-cta fade-in-up" data-target="about">
+                    <span>Join Our Community</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="scroll-indicator" data-target="about">
+                <div class="scroll-text">Scroll to the next</div>
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-media">
+                <video src="./video.mp4" class="hero-video" muted autoplay loop playsinline controls="false">
+                    <source src="./video.mp4" type="video/mp4">
+                    
+                </video>
+                <div class="hero-logo-container">
+                    <img src="circle-cropped.jpeg" alt="Enigma Logo" class="hero-logo">
+                </div>
+            </div>
+            <div class="innovation-hub">
+                <div class="hub-center">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="orbit-ring orbit-1">
+                    <div class="orbit-item" data-tooltip="Innovation">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                </div>
+                <div class="orbit-ring orbit-2">
+                    <div class="orbit-item" data-tooltip="Community">
+                        <i class="fas fa-users"></i>
+                    </div>
+                </div>
+                <div class="orbit-ring orbit-3">
+                    <div class="orbit-item" data-tooltip="Growth">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">ABOUT ECELL</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="quote-section fade-in-up">
+                <div class="quote-content">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Business need to go beyond the interest of their companies to the communities they serve.</p>
+                    <div class="quote-author">— RATAN TATA</div>
+                </div>
+            </div>
+
+            <div class="about-content fade-in-up">
+                <div class="about-text">
+                    <p>Enigma E-Cell aims to transform itself into a platform to launch the leaders of tomorrow towards the path of success. We plan to widen our scope of impact by allowing not only students but also working professionals, retired personnel, etc. to have an opportunity to fabricate their vision into reality.</p>
+                    
+                    <p>Opportunities and networks are the two defining factors in the realm of entrepreneurship that makes all the difference. We want to make sure that there's no dearth of either. Our team is a small group of hard-working individuals who work day in, day out to bring us closer to our vision, one step at a time.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-target"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Vision</h4>
+                                <p>Launch leaders of tomorrow</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Network</h4>
+                                <p>Connect opportunities</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Community</h4>
+                                <p>Inclusive platform for all</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">EVENTS</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="quote-section fade-in-up">
+                <div class="quote-content">
+                    <div class="quote-mark">"</div>
+                    <p class="quote-text">Ideas are no one's Monopoly Think Big, Think Fast, Think Ahead</p>
+                    <div class="quote-author">— DHIRUBHAI AMBANI</div>
+                </div>
+            </div>
+
+            <div class="events-grid">
+                <div class="event-card fade-in-up" data-delay="100">
+                    <div class="event-header">
+                        <div class="event-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>IDEATHON</h3>
+                    </div>
+                    <div class="event-content">
+                        <p>National level business competition - the flagship event for NMIT technofest. An innovative, intense, and brainstorming event encouraging modern ideas to solve real-life issues.</p>
+                    </div>
+                    <div class="event-footer">
+                        <button class="btn btn--outline learn-more-btn" data-event="IDEATHON">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="event-card fade-in-up" data-delay="200">
+                    <div class="event-header">
+                        <div class="event-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>INCEPTION</h3>
+                    </div>
+                    <div class="event-content">
+                        <p>Platform to shape the future with true potential and creativity. Where genuine ideas get the opportunity to be incubated and transformed into reality.</p>
+                    </div>
+                    <div class="event-footer">
+                        <button class="btn btn--outline learn-more-btn" data-event="INCEPTION">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="event-card fade-in-up" data-delay="300">
+                    <div class="event-header">
+                        <div class="event-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>WORKSHOPS</h3>
+                    </div>
+                    <div class="event-content">
+                        <p>Hands-on learning experiences designed to equip aspiring entrepreneurs with practical skills and knowledge needed to build successful ventures.</p>
+                    </div>
+                    <div class="event-footer">
+                        <button class="btn btn--outline learn-more-btn" data-event="WORKSHOPS">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="events-description fade-in-up">
+                <p>Ideathon, a national level business competition is the organized by ecell is the flagship event for the technofest of NMIT. This is an Innovative, Intense, and brainstorming event which encourages new and modern ideas to solve the real-life issues. It provides a platform to shape the future with true potential and creativity. Few genuine ideas will be given a one time opportunity to get incubated.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">WHAT PEOPLE SAY?</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in-up" data-delay="100">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Happy to interact with innovative minds."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h5>AANSHUL SADARIA</h5>
+                            <span>SDE GOOGLE</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in-up" data-delay="200">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"After visiting E-Cell NMIT event, can surely guarantee that there are a plenty of Startups on their way by NMITIANS."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h5>ANKUSH SEHGAL</h5>
+                            <span>FOUNDER AND CEO OF WORTHYNETWORK OPC PVT. LTD.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card fade-in-up" data-delay="300">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p>"Had a great time interacting with the curious and keen audience."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h5>HARSHIT SRIVASTAVA</h5>
+                            <span>IIFT DELHI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">CONTACT</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="contact-content fade-in-up">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <a href="mailto:ecell@nmit.ac.in">ecell@nmit.ac.in</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Visit Us</h4>
+                            <p>NMIT Campus, Bangalore</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Join Us</h4>
+                            <p>Be part of our entrepreneurial community</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" target="_blank" class="social-icon">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>ENIGMA</h3>
+                    <p>The Entrepreneurship Cell of NMIT</p>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2025 ENIGMA - The Entrepreneurship Cell of NMIT. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+</html>
